@@ -1,0 +1,54 @@
+PS : je tenais à m'excuser de ne pas avoir respecter la consigne et d'avoir répondu aux question en notes plutôt que dans le fichier pdf mais je trouvais cela plus simple et efficace.
+
+
+
+
+3. Visualisation des données (power BI)
+
+b) Visualisation des données
+
+- Où se trouvent les différents sites parisiens des JO ?
+
+--> Les différents sites des JO sont localisés à Paris, notamment dans des arrondissements spécifiques tels que le 7e, le 16e, ou encore des lieux emblématiques comme la Tour Eiffel, le Grand Palais, l’Hôtel de Ville, etc. (voir la carte)
+
+
+
+-- Comment sont réparties les épreuves en fonction des paniers ? Quel est le panier
+le plus représenté ?
+
+--> La majorité des épreuves des JO sont dans le panier Préliminaires/Séries, suivi des Éliminatoires et des Qualifications. Les paniers comme les Matchs pour le bronze ou les Entraînements sont très peu représentés.
+Le panier le plus représenté est donc Préliminaires/Séries.
+
+
+
+-- Quelle est la répartition des sites par département (en pourcentage) ? 
+   Après Paris quel est le second département en nombre de sites pour les JO ?
+
+--> La majorité des sites des JO sont situés à Paris (45,65%), suivi par le département de Seine-Saint-Denis (13,04%) et des Yvelines (10,87%). Les autres départements représentent une part plus faible, généralement autour de 2% à 4% chacun.
+Le deuxième département en nombre de sites est donc la Seine-Saint-Denis.
+ 
+
+
+-- Quelle est la répartition des athlètes par Pays ? Quel est le pays le plus
+représenté ?
+
+--> La répartition des athlètes par pays montre une forte concentration en France, qui est le pays le plus représente. D'autres pays ont un nombre important d'athlètes tel que la Chine, les Etats-Unis, le Japon, l'Allemagne, l'Espagne et quelques autres.
+D'autres pays ont un nombre plus faible de participants.
+
+
+
+-- En août 2024, quel genre (Women, Men ou Mixte) propose le plus d’épreuves ?
+
+--> En août 2024, il y a plus d'épreuves pour le genre Men.
+
+
+
+-- Donner les chiffres clés des JO 2024 (nb épreuves, nb de sites, de pays, et
+d’athlètes). Y a-t-il eu plus d’épreuves en juillet ou en août ?
+
+--> nb épreuves : 12543
+    nb de sites : 46
+    nb de pays : 172
+    nb d'athlètes : 8686
+
+Il y a eu plus d'épreuves en juillet (9612) qu'en août (2930).
